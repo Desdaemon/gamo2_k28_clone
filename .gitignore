@@ -2,3 +2,4 @@
 *.log
 *.dsn
 fp-info-cache
+gerber/
