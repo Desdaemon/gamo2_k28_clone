@@ -3,3 +3,7 @@
 *.dsn
 fp-info-cache
 gerber/
+*.pyc
+fab/gerbers/
+.history/
+~*.lck

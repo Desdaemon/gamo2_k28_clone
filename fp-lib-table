@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "marbastlib-mx")(type "KiCad")(uri "${KIPRJMOD}/footprints/marbastlib-mx.pretty")(options "")(descr "Vendored from ebastler/marbastlib, CERN-OHL-P-2.0"))
+  (lib (name "gamo2_k28_clone")(type "KiCad")(uri "${KIPRJMOD}/footprints/gamo2_k28_clone.pretty")(options "")(descr "Project footprints"))
+)
